@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Theara — Data Science and Engineering">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c6cff"/>
+      <stop offset="55%" stop-color="#34e0c4"/>
+      <stop offset="100%" stop-color="#ff7ab8"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity=".05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="18%" cy="8%" r="70%">
+      <stop offset="0%" stop-color="#7c6cff" stop-opacity=".5"/>
+      <stop offset="100%" stop-color="#7c6cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#07070c"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <rect x="90" y="120" width="86" height="86" rx="24" fill="url(#g)"/>
+  <text x="133" y="182" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
+        font-size="52" font-weight="800" fill="#08080e">T</text>
+
+  <text x="90" y="300" font-family="Inter, Helvetica, Arial, sans-serif" font-size="74"
+        font-weight="800" fill="#ececf3" letter-spacing="-3">Turning messy data</text>
+  <text x="90" y="384" font-family="Inter, Helvetica, Arial, sans-serif" font-size="74"
+        font-weight="800" letter-spacing="-3" fill="url(#g)">into decisions.</text>
+
+  <text x="90" y="452" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#9c9caf">
+    Theara · Year 3 Data Science &amp; Engineering
+  </text>
+
+  <text x="90" y="546" font-family="'JetBrains Mono', monospace" font-size="24" fill="#6a6a80"
+        letter-spacing="4">PYTHON · PYTORCH · SQL · DAGs</text>
+</svg>
