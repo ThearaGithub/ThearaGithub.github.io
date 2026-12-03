@@ -359,7 +359,7 @@ if (canHover && !reduceMotion) {
 
       ctx.beginPath();
       ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(137, 180, 250, 0.5)";
+      ctx.fillStyle = "rgba(227, 164, 85, 0.55)";
       ctx.fill();
     }
 
@@ -373,7 +373,7 @@ if (canHover && !reduceMotion) {
         ctx.beginPath();
         ctx.moveTo(a.x, a.y);
         ctx.lineTo(b.x, b.y);
-        ctx.strokeStyle = `rgba(203, 166, 247, ${alpha.toFixed(3)})`;
+        ctx.strokeStyle = `rgba(207, 122, 82, ${alpha.toFixed(3)})`;
         ctx.lineWidth = 1;
         ctx.stroke();
       }

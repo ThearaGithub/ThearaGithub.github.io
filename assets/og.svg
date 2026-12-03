@@ -1,36 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Theara, data and geometry">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#89b4fa"/>
-      <stop offset="55%" stop-color="#cba6f7"/>
-      <stop offset="100%" stop-color="#94e2d5"/>
+      <stop offset="0%" stop-color="#e3a455"/>
+      <stop offset="55%" stop-color="#cf7a52"/>
+      <stop offset="100%" stop-color="#85b79b"/>
     </linearGradient>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M48 0H0v48" fill="none" stroke="#ffffff" stroke-opacity=".045" stroke-width="1"/>
     </pattern>
     <radialGradient id="glow" cx="20%" cy="10%" r="75%">
-      <stop offset="0%" stop-color="#89b4fa" stop-opacity=".35"/>
-      <stop offset="100%" stop-color="#89b4fa" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#e3a455" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#e3a455" stop-opacity="0"/>
     </radialGradient>
   </defs>
 
-  <rect width="1200" height="630" fill="#11111b"/>
+  <rect width="1200" height="630" fill="#14110f"/>
   <rect width="1200" height="630" fill="url(#grid)"/>
   <rect width="1200" height="630" fill="url(#glow)"/>
 
   <rect x="90" y="110" width="84" height="84" rx="22" fill="url(#g)"/>
   <text x="132" y="170" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif"
-        font-size="50" font-weight="800" fill="#11111b">T</text>
+        font-size="50" font-weight="800" fill="#14110f">T</text>
 
   <text x="90" y="292" font-family="Inter, Helvetica, Arial, sans-serif" font-size="70"
-        font-weight="800" fill="#cdd6f4" letter-spacing="-3">Data, geometry,</text>
+        font-weight="800" fill="#f0e9dd" letter-spacing="-3">Data, geometry,</text>
   <text x="90" y="372" font-family="Inter, Helvetica, Arial, sans-serif" font-size="70"
         font-weight="800" letter-spacing="-3" fill="url(#g)">and things you can click.</text>
 
-  <text x="90" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#a6adc8">
+  <text x="90" y="446" font-family="Inter, Helvetica, Arial, sans-serif" font-size="29" fill="#b9ad9c">
     Theara · Data Science and Engineering · Phnom Penh
   </text>
 
-  <text x="90" y="540" font-family="'JetBrains Mono', monospace" font-size="22" fill="#6c7086"
+  <text x="90" y="540" font-family="'JetBrains Mono', monospace" font-size="22" fill="#7d7266"
         letter-spacing="5">PYTHON · THREE.JS · FASTAPI · STREAMLIT</text>
 </svg>
