@@ -1,60 +1,63 @@
-# Theara — Portfolio
+# thearagithub.github.io
 
-Personal portfolio site for a Year 3 **Data Science & Engineering** student.
-Static HTML/CSS/JS — no build step, no dependencies. Hosted on GitHub Pages.
+Personal site for Theara, Data Science and Engineering student in Phnom Penh.
 
-**Live:** `https://thearagithub.github.io/Portfolio/`
+Live: **https://thearagithub.github.io/**
+
+Static HTML, CSS and JavaScript. No build step, no dependencies, no tracker.
 
 ---
 
+## What is on it
+
+- Animated hero with a canvas particle field, typed line and count-up stats
+- About section
+- Project grid built from the real repos (filterable)
+- Stack, approach, contact
+- Scroll reveal, card tilt and spotlight, magnetic buttons
+- Respects `prefers-reduced-motion`
+
+## Files
+
+```
+index.html      page content
+styles.css      all styling and animation
+script.js       project data + interactions
+assets/
+  avatar.jpg    GitHub avatar
+  favicon.svg   tab icon
+  og.svg        social share card
+.nojekyll       serve files as-is, no Jekyll
+```
+
+## Edit content
+
+| Change | Where |
+| --- | --- |
+| Projects: title, description, tags, links, metric | `script.js`, `PROJECTS` array at the top |
+| Hero text, stats, about, approach, contact | `index.html` |
+| Colors, spacing, animation timing | `styles.css`, `:root` block |
+| Social share image | `assets/og.svg` |
+
+Project categories are generated from the `cat` field, so a new category appears as a
+filter button by itself.
+
+The contact section links to GitHub only. To add an email, replace the primary button
+`href` in `#contact` with `mailto:you@example.com` and update the label.
+
 ## Run locally
 
-Just open `index.html` in your browser, or serve the folder:
-
 ```bash
-# Python
 python -m http.server 8000
-# or Node
-npx serve .
 ```
 
-Then visit <http://localhost:8000>.
+Then open <http://localhost:8000>.
 
-## Edit your content
+## Deploy
 
-| What you want to change | Where |
-| --- | --- |
-| **Projects** (title, description, tags, links, metric) | `script.js` → `PROJECTS` array at the top |
-| Name, hero text, stats, about, experience | `index.html` |
-| Colors / accent gradient | `styles.css` → `:root` variables |
-| Portrait image | `assets/avatar.svg` (replace with a `.jpg`, update the `<img>` in `index.html`) |
-| Résumé | Drop your PDF in as `assets/resume.pdf` |
-| Email / social links | `index.html` → `#contact` section |
+This repo is named `<user>.github.io`, so GitHub Pages publishes `main` at the root URL
+automatically. Push and wait about a minute.
 
-To hide a project temporarily, just delete its object from the `PROJECTS` array.
-The category filter buttons rebuild themselves automatically.
+## Credits
 
-## Deploy on GitHub Pages
-
-1. Push everything to the `main` (or `master`) branch of your repo.
-2. GitHub → **Settings → Pages**.
-3. Under *Build and deployment*: Source = **Deploy from a branch**, Branch = **`main` / `master`**, folder = **`/ (root)`**.
-4. Save. Wait ~1 minute, then open `https://thearagithub.github.io/Portfolio/`.
-
-> `/.nojekyll` is included so GitHub serves the files as-is with no Jekyll processing.
-
-## Structure
-
-```
-Portfolio/
-├── index.html        # all page content
-├── styles.css        # design system + layout
-├── script.js         # project data + interactions
-├── .nojekyll         # skip Jekyll on GitHub Pages
-├── README.md
-└── assets/
-    ├── avatar.svg    # portrait / monogram
-    ├── favicon.svg   # tab icon
-    ├── og.svg        # social share card
-    └── resume.pdf    # ← drop your résumé here
-```
+Built by hand. Fonts: Inter and JetBrains Mono from Google Fonts.
